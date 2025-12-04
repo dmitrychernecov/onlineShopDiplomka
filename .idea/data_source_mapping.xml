@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="DataSourcePerFileMappings">
+    <file url="file://$APPLICATION_CONFIG_DIR$/consoles/db/4f45e1eb-4f8a-47af-b510-91ed41435e77/console.sql" value="4f45e1eb-4f8a-47af-b510-91ed41435e77" />
+    <file url="file://$PROJECT_DIR$/src/main/resources/db/migration/V1_1764815344__CREATE_BASE_TABLES.sql" value="4f45e1eb-4f8a-47af-b510-91ed41435e77" />
+  </component>
+</project>
